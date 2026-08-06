@@ -1,0 +1,9 @@
+LOAD DATA INFILE 'orders.csv'
+INTO TABLE orders
+FIELDS TERMINATED BY ','
+IGNORE 1 ROWS;
+
+LOAD DATA INFILE 'order_details.csv'
+INTO TABLE order_details
+FIELDS TERMINATED BY ','
+IGNORE 1 ROWS;
